@@ -1,0 +1,4 @@
+.DS_Store
+
+# Zed fetches/builds grammars from extension.toml for local dev installs.
+grammars/
